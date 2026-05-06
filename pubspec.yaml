@@ -1,0 +1,28 @@
+name: offline_file_manager
+description: "Offline File Manager with versioning, comments, sharing, and sync conflict resolution."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: any
+  hive: any
+  hive_flutter: any
+  path_provider: any
+  intl: any
+  uuid: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  hive_generator: any
+  build_runner: any
+
+flutter:
+  uses-material-design: true
